@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="MD. Ashraful Islam — AI & ML Learner" width="100%" />
+  <img src="banner.svg?v=2" alt="MD. Ashraful Islam — AI & ML Learner" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Ashraful Islam</h1>
