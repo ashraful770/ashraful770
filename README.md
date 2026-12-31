@@ -26,3 +26,10 @@ AI & ML learner in the **Ostad AI & ML Engineering Bootcamp (Batch 8)**. I am a 
 - **[git-practice-Ashraful-Islam](https://github.com/ashraful770/git-practice-Ashraful-Islam)** — My Git practice repository while learning Git and GitHub.
 
 Thanks for visiting my profile!
+
+## 🔗 Connect with me
+
+- [Facebook](https://facebook.com/Muhammad.Ashraful.Islam.SS)
+- [Instagram](https://instagram.com/ashraful.islam770)
+
+
